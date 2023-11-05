@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  indexer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: /usr/local/bin/indexer
+    env_file: .env
+    depends_on:
+      - dragonflydb
+
+  tonville-sync:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: /usr/local/bin/tonville-sync
+    env_file: .env
+
+  tonville-rpc:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: /usr/local/bin/tonville-rpc
+    env_file: .env 
+    ports:
+      - "4000:4000"
+    depends_on:
+      - dragonflydb
+
+  dragonflydb:
+    image: docker.dragonflydb.io/dragonflydb/dragonfly
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1

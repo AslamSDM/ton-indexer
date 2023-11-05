@@ -1,0 +1,2 @@
+[workspace]
+members = ["tonapi", "indexer", "tonville-rpc", "tonville-utils", "tonville-sync"]

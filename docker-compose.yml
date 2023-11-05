@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  rpc:
+    image: registry.digitalocean.com/tonville-rpc/rpc:latest
+    env_file: .env
+    ports:
+      - "80:80"
