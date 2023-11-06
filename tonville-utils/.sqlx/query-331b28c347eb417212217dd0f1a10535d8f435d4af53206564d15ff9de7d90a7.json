@@ -1,0 +1,34 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "Insert Into \"Transaction\" ( id, \"type\", \"walletPublicKey\", \"walletNetwork\", \"tribeAddress\", \"tribeNetwork\", \"timestamp\", \"amount\" , \"price\") \n        Values($1,$2,$3,$4,$5,$6,$7,$8,$9)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Text",
+        {
+          "Custom": {
+            "name": "TransactionType",
+            "kind": {
+              "Enum": [
+                "MINT",
+                "BUY",
+                "SELL",
+                "GENERIC"
+              ]
+            }
+          }
+        },
+        "Text",
+        "Int4",
+        "Text",
+        "Int4",
+        "Int8",
+        "Int4",
+        "Numeric"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "331b28c347eb417212217dd0f1a10535d8f435d4af53206564d15ff9de7d90a7"
+}

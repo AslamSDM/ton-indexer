@@ -1,0 +1,22 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT MAX(timestamp) AS largest_lt FROM \"Transaction\" where \"tribeAddress\" = $1",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "largest_lt",
+        "type_info": "Int8"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text"
+      ]
+    },
+    "nullable": [
+      null
+    ]
+  },
+  "hash": "6f169d965d65c79a1b713275957bd7ad307da7b2c773d5c1ef12d3c5f7bee590"
+}

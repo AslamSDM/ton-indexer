@@ -1,0 +1,16 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "UPDATE \"Tribe\" SET supply = supply + $1, price=$3 WHERE address = $2",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Text",
+        "Numeric"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "5707c268c57024ef76d6b3d5ac91532427cbd7641eba656e60bd4801e9111316"
+}

@@ -1,0 +1,19 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "   Insert Into \n            \"Tribe\"(address, network, \"chiefPublicKey\" , \"chiefNetwork\", \"price\", \"supply\")\n            Values($1,$2,$3,$4,$5,$6)\n            ON CONFLICT (address, network)\n            DO NOTHING\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Int4",
+        "Text",
+        "Int4",
+        "Numeric",
+        "Int4"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "52895e2e9f0b82d208ce81a03d3a16db1af3b5a583f85c7ad19c98d375d8a1a1"
+}

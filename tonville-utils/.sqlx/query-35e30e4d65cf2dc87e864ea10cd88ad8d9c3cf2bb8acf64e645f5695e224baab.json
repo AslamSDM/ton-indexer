@@ -1,0 +1,15 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "Insert Into \"Wallet\"  (\"publicKey\",network)Values($1,$2)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Int4"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "35e30e4d65cf2dc87e864ea10cd88ad8d9c3cf2bb8acf64e645f5695e224baab"
+}

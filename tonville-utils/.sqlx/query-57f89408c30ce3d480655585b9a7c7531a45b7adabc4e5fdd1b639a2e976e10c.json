@@ -1,0 +1,15 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "Insert Into \"Wallet\" (\"publicKey\",network) Values($1,$2) \n                ON CONFLICT (\"publicKey\",network) \n                DO NOTHING",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Int4"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "57f89408c30ce3d480655585b9a7c7531a45b7adabc4e5fdd1b639a2e976e10c"
+}
