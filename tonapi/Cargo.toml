@@ -1,0 +1,22 @@
+[package]
+name = "tonapi"
+version = "0.1.0"
+edition = "2021"
+
+
+[lib]
+name = "tonapi"
+
+[dependencies]
+tonlib = {git="https://github.com/boomerangtonville/tonlib-rs.git"}
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = {version = "0.23.1",features = ["native-tls"]}
+url = "2.5.2"
+futures-util = "0.3.30"
+serde = {version = "1.0.204" ,features = ["derive"]}
+serde_json = "1.0.122"
+tokio-native-tls = "0.3.1"
+native-tls = "0.2.12"
+reqwest = { version = "0.12", features = ["json"] }
+reqwest-retry = "0.6.0"
+reqwest-middleware = "0.3.2"
