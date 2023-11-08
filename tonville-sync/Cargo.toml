@@ -1,0 +1,36 @@
+[package]
+name = "tonville-sync"
+version = "0.1.0"
+edition = "2021"
+
+[profile.dev]
+debug = true
+
+
+[dependencies]
+tonlib = {git="https://github.com/boomerangtonville/tonlib-rs.git"}
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = { version = "0.23.1", features = ["native-tls"] }
+url = "2.5.2"
+futures-util = "0.3.30"
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = "1.0.122"
+tokio-native-tls = "0.3.1"
+native-tls = "0.2.12"
+reqwest = { version = "0.12", features = ["json"] }
+tonapi = { path = "../tonapi" }
+tonville-utils = { path = "../tonville-utils" }
+sqlx = { version = "0.7", features = [
+    "runtime-tokio",
+    "tls-native-tls",
+    "postgres",
+    "rust_decimal",
+] }
+rocksdb = "0.22.0"
+dotenv = "0.15.0"
+rust_decimal = "1.35.0"
+cron = "0.12.1"
+num-bigint = "0.4.6"
+redis = { version = "0.26.1", features = ["tokio-comp"] }
+tracing = "0.1.40"
+tracing-subscriber = { version = "0.3.18", features = ["env-filter"] }
