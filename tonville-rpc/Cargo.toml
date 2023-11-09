@@ -1,0 +1,30 @@
+[package]
+name = "tonville-rpc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+jsonrpsee = { version = "0.24.3", features = [
+    "server",
+    "http-client",
+    "ws-client",
+    "macros",
+    "client-ws-transport-tls",
+] }
+hyper = "1.4.1"
+tower-http = { version = "0.5.2", features = ["full"] }
+tracing-subscriber = { version = "0.3.18", features = ["env-filter"] }
+anyhow = "1.0.86"
+tokio-stream = { version = "0.1", features = ["sync"] }
+futures = "0.3"
+tower = { version = "0.4.13", features = ["full"] }
+tracing = "0.1.34"
+tonapi = { path = "../tonapi" }
+tonville-utils = { path = "../tonville-utils" }
+sqlx = { version = "0.7", features = [ "runtime-tokio", "tls-native-tls", "postgres" ,"rust_decimal"] }
+dotenv = "0.15.0"
+redis = { version = "0.26.1", features = ["tokio-comp","aio"] }
+rocksdb = "0.22.0"
